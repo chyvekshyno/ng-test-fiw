@@ -1,0 +1,29 @@
+.main-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-container {
+  width: 60%;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(100px, 1fr)); // 4 columns
+  grid-template-rows: repeat(3, 150px);     
+  grid-template-areas: 
+    "users users settings settings"
+    "users users analytic analytic"
+    "data data analytic analytic"
+  ;
+  width: 60%;
+  align-items: stretch;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.grid-item {
+  height: 100%;
+}
